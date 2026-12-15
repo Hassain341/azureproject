@@ -1,0 +1,16 @@
+{
+	"name": "gokuldf-azureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d5dfeaca-6cbd-43ac-90b9-d09e41ffcdee",
+		"tenantId": "6f7502c1-fa1f-49d6-94b9-dd4751913545"
+	}
+}
